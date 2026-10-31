@@ -1,6 +1,6 @@
 ## Hey, I'm Afeez 👋
 
-💻 **Software & Browser Systems Engineer** • 📊 **Data Science Lead (GDG)**
+💻 **Software  Engineer** • 📊 **Data Science Lead (GDG)**
 
 > I build high-performance web applications, local-first browser engines, and interactive 3D experiences. Currently focused on taking complex products from zero to production across frontend architecture, automated telemetry, and client-side AI.
 
